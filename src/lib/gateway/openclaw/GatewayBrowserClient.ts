@@ -572,6 +572,7 @@ export class GatewayBrowserClient {
       client: {
         id: this.opts.clientName ?? GATEWAY_CLIENT_NAMES.CONTROL_UI,
         version: this.opts.clientVersion ?? "dev",
+        buildId: "dev",
         platform: this.opts.platform ?? navigator.platform ?? "web",
         mode: effectiveMode,
         instanceId: this.opts.instanceId,
