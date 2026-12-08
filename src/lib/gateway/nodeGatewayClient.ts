@@ -125,6 +125,7 @@ const buildConnectParams = async (params: {
   client: {
     id: GATEWAY_CLIENT_ID,
     version: "dev",
+    buildId: "dev",
     platform: process.platform,
     mode: "webchat",
   },
